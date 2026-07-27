@@ -6,7 +6,7 @@
 
 ## 👨‍💻 About Me
 
-🎓 Pursuing **Bachelor of Computer Applications (BCA)** at **Sri Bhuvanendra College, Karkala** (Graduating in **2026**).
+🎓 Pursuing **Bachelor of Computer Applications (BCA)** at **Sri Bhuvanendra College, Karkala** (Graduated in **2026**).
 
 📊 Passionate about transforming raw data into meaningful business insights through interactive dashboards, data visualization, and analytical problem-solving.
 
