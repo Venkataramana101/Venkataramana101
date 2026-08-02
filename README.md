@@ -6,16 +6,17 @@
 
 ## 👨‍💻 About Me
 
-🎓 **Bachelor of Computer Applications (BCA)** at **Sri Bhuvanendra College, Karkala** (Graduated in **2026**).
+🎓 **Bachelor of Computer Applications (BCA)** at **Sri Bhuvanendra College, Karkala** (Graduated in 2026).
 
-📊 Passionate about transforming raw data into meaningful business insights through interactive dashboards, data visualization, and analytical problem-solving.
+📊 Aspiring **Data Analyst** passionate about transforming raw data into actionable business insights through dashboards, data visualization, and analytical problem-solving.
 
-💡 I enjoy working on real-world business datasets and building dashboards that support data-driven decision making.
+💡 I enjoy analyzing real-world business datasets and building interactive dashboards that support data-driven decision-making.
 
-🌐 Alongside data analytics, I have worked as a **Freelance Web Developer**, building **4 live React-based websites** for clients.
+🚀 **Co-Founder of Pixova Studio**, a digital solutions agency specializing in modern websites and web applications for businesses.
+
+💻 **Freelance Web Developer** with experience developing **4+ production-ready React-based websites**, delivering responsive, scalable, and user-focused solutions for clients.
 
 📍 Karkala, Udupi, India
-
 ---
 
 ## 🚀 What I'm Currently Working On
