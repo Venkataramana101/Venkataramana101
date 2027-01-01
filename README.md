@@ -1,30 +1,51 @@
-<h1 align="center">Hi 👋, I'm B. Venkataramana Shenoy</h1>
+# Hi 👋, I'm B. Venkataramana Shenoy
 
-<h3 align="center">Aspiring Data Analyst | Business Intelligence Analyst | Turning Data into Business Insights</h3>
+### IT Operations Executive | Application Support | Software Development | Data Analytics
 
 ---
 
 ## 👨‍💻 About Me
 
-🎓 **Bachelor of Computer Applications (BCA)** at **Sri Bhuvanendra College, Karkala** (Graduated in 2026).
+💼 Currently working as an **IT Operations Executive at Ramaiah Capital Private Limited**, an NBFC based in Bengaluru, India.
 
-📊 Aspiring **Data Analyst** passionate about transforming raw data into actionable business insights through dashboards, data visualization, and analytical problem-solving.
+🏦 Working in the IT department, managing and supporting business-critical software applications used for **Loan Origination and Loan Management**.
 
-💡 I enjoy analyzing real-world business datasets and building interactive dashboards that support data-driven decision-making.
+🖥️ Responsible for managing software applications, monitoring issues, handling support tickets, troubleshooting technical problems, and ensuring smooth day-to-day software operations.
 
-🚀 **Co-Founder of Pixova Studio**, a digital solutions agency specializing in modern websites and web applications for businesses.
+🤝 Coordinating with external software vendors to resolve major technical issues and backend-related problems.
 
-💻 **Freelance Web Developer** with experience developing **4+ production-ready React-based websites**, delivering responsive, scalable, and user-focused solutions for clients.
+💻 Also involved in developing internal software solutions and applications based on business and operational requirements.
 
-📍 Karkala, Udupi, India
+🎓 Bachelor of Computer Applications (BCA), Sri Bhuvanendra College, Karkala (Graduated in 2026).
+
+📊 Interested in Data Analytics, Business Intelligence, and using technology to improve business processes.
+
+🚀 Co-Founder of Pixova Studio, a digital solutions agency specializing in modern websites and web applications.
+
+---
+
+## 📍 Bengaluru, Karnataka, India
+
+## 💼 Professional Experience
+
+### IT Operations Executive | Ramaiah Capital Private Limited
+
+- Managing and supporting software applications used for Loan Origination and Loan Management.
+- Handling software-related issues, troubleshooting problems, and resolving support tickets.
+- Coordinating with software vendors for major technical issues requiring backend-level intervention.
+- Monitoring application performance and ensuring smooth day-to-day operations.
+- Developing internal software solutions based on business requirements.
+- Working with business teams to understand technical requirements and provide IT support.
+
 ---
 
 ## 🚀 What I'm Currently Working On
 
-- 📈 Building Business Intelligence & Data Analytics Projects
-- 📊 Creating interactive dashboards using Power BI & Excel
-- 🧠 Improving SQL problem-solving skills
-- 💼 Expanding my Data Analytics portfolio with real-world business projects
+- Managing and improving business-critical software applications.
+- Developing software solutions to address internal business requirements.
+- Improving application support and troubleshooting skills.
+- Exploring automation and technology-driven business solutions.
+- Building projects in Data Analytics and Business Intelligence.
 
 ---
 
@@ -46,10 +67,11 @@
 - CSS
 - JavaScript
 
-### 🛠 Tools
+### 🛠️ Tools & Technologies
 - Git
 - GitHub
 - VS Code
+- Microsoft Excel
 
 ---
 
@@ -68,64 +90,34 @@
 
 ## 💼 Freelancing Experience
 
-✔ Developed **4 React-based websites** for real clients.
-
-✔ Worked directly with clients to understand business requirements and deliver responsive web solutions.
-
-✔ Successfully delivered projects that are currently live and in use.
+- Developed 4+ React-based websites for real clients.
+- Worked directly with clients to understand business requirements.
+- Delivered responsive and user-friendly web solutions.
+- Co-founded Pixova Studio, providing digital solutions to businesses.
 
 ---
 
 ## 🏆 Achievements
 
-- 💻 Built **3 Business Analytics Projects**
-- 🌐 Developed **4 Live Client Websites**
-- 🧩 Solved **50+ SQL Problems** on HackerRank
-- 📈 Continuously building projects focused on solving real-world business problems
+- 💻 Built 3 Business Analytics Projects.
+- 🌐 Developed 4+ Live Client Websites.
+- 🧩 Solved 50+ SQL Problems on HackerRank.
+- 💼 Gaining professional experience in IT Operations and Application Support.
 
 ---
 
 ## 📜 Certifications
 
-- ✅ Deloitte Data Analytics Job Simulation
-- ✅ Tata GenAI Powered Data Analytics Job Simulation
-- ✅ SQL (Intermediate) – HackerRank
-
----
-
-## 🎯 Career Objective
-
-I am actively seeking opportunities as a **Data Analyst** or **Business Intelligence Analyst**, where I can apply analytical thinking, SQL, Excel, Power BI, and data visualization skills to solve business problems and create meaningful insights.
+- Deloitte Data Analytics Job Simulation.
+- Tata GenAI Powered Data Analytics Job Simulation.
+- SQL (Intermediate) – HackerRank.
 
 ---
 
 ## 📫 Connect With Me
 
-📧 **Email:**  
-**bvenkataramanashenoy715@gmail.com**
+📧 **Email:** bvenkataramanashenoy715@gmail.com
 
-💼 **LinkedIn:**  
-https://linkedin.com/in/venkataramana-shenoy
+💼 **LinkedIn:** https://linkedin.com/in/venkataramana-shenoy
 
-🌐 **GitHub:**  
-https://github.com/Venkataramana101
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Venkataramana101&show_icons=true&theme=github_dark" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Venkataramana101&theme=github-dark" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Venkataramana101&layout=compact&theme=github_dark" />
-</p>
-
----
-
-⭐ **"Data tells a story—I enjoy uncovering it and transforming it into actionable business insights."**
+🌐 **GitHub:** https://github.com/Venkataramana101
